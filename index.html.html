@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لغتي بالأرقام.. رياضياتي بالعربية</title>
+<meta name="claude:search" content="موقع تعليمي تفاعلي بالعربية لطالبات الصف الرابع الابتدائي بمناسبة اليوم العالمي للغة العربية. يضم ألعاب كتابة الأعداد بالحروف، وهندسة الزخارف، ومسائل لفظية، ومسابقة من ١٥ سؤالاً، وشهادة إنجاز قابلة للطباعة. بألوان التركواز والذهبي والوردي.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--t:#1b8f94;--td:#0f6468;--g:#e3a72f;--p:#f7d3dc;--pd:#d9728f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',Tahoma,'Segoe UI',sans-serif;background:#fffaf5 radial-gradient(circle,rgba(27,143,148,.13) 2px,transparent 2px) 0 0/28px 28px;color:#27373a;font-size:18px}
+header{background:linear-gradient(135deg,var(--t),var(--td));color:#fff;padding:14px;text-align:center;border-bottom:6px solid var(--g)}
+h1{margin:0;font-size:clamp(20px,4.5vw,34px)}h2{color:var(--td);margin:4px 0}
+.pr{background:rgba(255,255,255,.3);border-radius:20px;height:16px;max-width:520px;margin:8px auto 2px;overflow:hidden}
+#pb{height:100%;width:0;background:var(--g);transition:width .5s}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px;background:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;box-shadow:0 2px 8px #0002}
+nav button{white-space:nowrap;border:2px solid var(--t);background:#fff;color:var(--td);border-radius:20px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}
+nav button.on{background:var(--t);color:#fff}
+main{max-width:900px;margin:auto;padding:10px}
+.sec{display:none}.sec.on{display:block}
+.card{background:#fff;border-radius:22px;border:3px dashed var(--g);padding:16px;margin:12px 0}
+.hero{text-align:center;background:linear-gradient(#fff,var(--p));border-radius:26px;padding:24px 12px;border:3px solid var(--t)}
+.hero h2{font-size:clamp(26px,6vw,44px)}
+.b{background:var(--g);color:#3b2a00;border:0;border-radius:16px;padding:10px 20px;font:inherit;font-weight:900;cursor:pointer;margin:4px}
+.b:active{transform:scale(.96)}
+.big{font-size:clamp(30px,8vw,52px);color:var(--t);font-weight:900;text-align:center}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:8px}
+.opts button{background:#e8f6f6;border:2px solid var(--t);border-radius:14px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
+.opts button.good{background:#c9f2d6;border-color:#2fa862}.opts button.bad{background:#ffd6d6;border-color:#d44}
+.fb{margin-top:8px;font-weight:700;color:var(--td)}
+input,textarea{font:inherit;padding:8px;border-radius:12px;border:2px solid var(--t);width:100%;margin:4px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lt{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.lt div{background:var(--p);border-radius:16px;padding:10px;text-align:center}.lt b{font-size:40px;color:var(--td)}
+svg.g{width:100%;max-width:520px;display:block;margin:auto}.sh{cursor:pointer}
+.sh.f>rect:first-child{fill:#c9f2d6;stroke:#2fa862;stroke-dasharray:0;stroke-width:4}
+#grid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:360px;margin:auto}
+#grid button{aspect-ratio:1;border:2px solid var(--g);background:#fffaf0;border-radius:10px;font-size:26px;cursor:pointer}
+.cf{position:fixed;top:-30px;font-size:26px;animation:fall 2.2s linear forwards;z-index:99;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+#cert{background:#fff;border:12px double var(--g);outline:6px solid var(--t);outline-offset:-24px;padding:34px 18px;text-align:center;border-radius:10px;margin-top:10px}
+#cert h3{font-size:clamp(22px,5vw,36px);color:var(--t);margin:6px}
+#cn{font-size:clamp(26px,6vw,42px);color:var(--pd);font-weight:900;border-bottom:3px dotted var(--g);display:inline-block;min-width:60%}
+.sg{display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;margin-top:20px;font-size:15px}
+footer{text-align:center;padding:16px;background:var(--td);color:#fff;font-size:15px;line-height:1.9}
+@media print{body *{visibility:hidden}#cert,#cert *{visibility:visible}#cert{position:absolute;inset:0;margin:0}}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:15px">🌙 اليوم العالمي للغة العربية ٱ ١٨ ديسمبر</div>
+<h1>«لغتي بالأرقام.. رياضياتي بالعربية»</h1>
+<div class="pr"><div id="pb"></div></div><small id="pt">إنجازك: ٠٪</small>
+</header>
+<nav id="nav"></nav>
+<main>
+<section class="sec on" id="home">
+<div class="hero"><div style="font-size:48px">✨🌙📚✨</div>
+<h2>أهلاً بكِ يا مبدعة!</h2>
+<p>اليوم العالمي للغة العربية يُحتفل به كل عام في ١٨ ديسمبر، تقديراً للغة القرآن الكريم والشعر والعلم، فهي من أغنى لغات العالم. واليوم نحتفل بها بالأرقام والأشكال معاً!</p>
+<p><b>هيا نجعل الرياضيات تتحدث العربية، ونكسب نجوماً ونصنع شهادتنا!</b></p>
+<button class="b" onclick="go('num')">🚀 ابدأي رحلتك</button></div>
+<div class="card">🔢 أرقام تتحدث · 📐 هندسة الحروف · 📖 مسائل لفظية · 🏆 تحدي العباقرة · 🎨 مبدعات الرياضيات · 🎓 شهادتك</div>
+</section>
+
+<section class="sec" id="num">
+<h2>🔢 الأرقام تتحدث بالعربية</h2>
+<div class="card"><div class="big" id="ns">٢٤٥٦</div><div class="big" style="font-size:24px" id="nw"></div>
+<button class="b" onclick="newNum()">🎲 عدد جديد</button>
+<h3>حوّلي أي عدد (١ – ٩٩٩٩) إلى كلمات:</h3><input id="ni" type="number" min="1" max="9999" placeholder="اكتبي عدداً"><div class="fb" id="no"></div></div>
+<div class="card"><h3>🧩 تدريب: القيمة المنزلية والأعداد بالكلمات</h3><div id="dr"></div><button class="b" onclick="drill()">سؤال جديد</button></div>
+<div class="card"><h3>✍️ لعبة «اكتبي العدد بلغتك»</h3><div class="big" id="wg">٢٤٥٦</div>
+<input id="wi" placeholder="اكتبي العدد بالحروف العربية…"><button class="b" onclick="chkW()">تحقق ✔</button><button class="b" onclick="newW()">عدد آخر</button><div class="fb" id="wf"></div></div>
+</section>
+
+<section class="sec" id="geo">
+<h2>📐 هندسة الحروف</h2>
+<div class="card"><h3>أشكال هندسية في حروفنا</h3><div class="lt">
+<div><b>ا</b><br>مستطيل طويل ▮</div><div><b>و</b><br>دائرة صغيرة ●</div><div><b>م</b><br>دائرة مع ذيل ○</div><div><b>ل</b><br>خط قائم وانحناء ⌋</div></div>
+<p>🏛️ في الزخارف العربية نرى المثلثات والمربعات والمستطيلات تتكرر لتصنع <b>أنماطاً</b> و<b>تناظراً</b> جميلاً.</p></div>
+<div class="card"><h3>🔍 لعبة «الهندسة في لغتي»</h3><div class="fb" id="gt"></div><svg class="g" id="gs" viewBox="0 0 400 300"></svg><div class="fb" id="gf"></div><button class="b" onclick="round()">جولة جديدة</button></div>
+<div class="card"><h3>🪞 التناظر والأنماط</h3><div id="sy"></div></div>
+</section>
+
+<section class="sec" id="prob">
+<h2>📖 لغتي تحل المسائل</h2><div class="card" id="pq"></div>
+</section>
+
+<section class="sec" id="quiz">
+<h2>🏆 تحدي العباقرة</h2>
+<div class="card"><p>١٥ سؤالاً متدرجة (سهل ٥ نقاط · متوسط ١٠ · صعب ١٥) ولكل سؤال ٣٠ ثانية.</p><button class="b" id="qs" onclick="qBegin()">▶ ابدئي التحدي</button>
+<div id="qi" class="fb"></div><div class="big" id="qt" style="font-size:26px"></div><div id="qh"></div></div>
+</section>
+
+<section class="sec" id="cre">
+<h2>🎨 مبدعات الرياضيات</h2>
+<div class="card"><h3>🃏 بطاقة العدد</h3><textarea id="cs" rows="2" placeholder="اكتبي جملة رياضية بالعربية، مثل: عندي خمسة كتب في حقيبتي"></textarea>
+<input id="cnum" type="number" min="1" max="9999" placeholder="اكتبي عدداً"><button class="b" onclick="card()">✨ صمّمي البطاقة</button>
+<div id="cd" style="text-align:center;border:4px solid var(--t);border-radius:20px;background:var(--p);padding:14px;margin-top:8px;display:none"></div></div>
+<div class="card"><h3>🔷 زخرفتي الهندسية</h3><p>انقري على المربعات لتغيير الشكل.</p><label><input type="checkbox" id="mr" style="width:auto"> تناظر تلقائي 🪞</label><div id="grid"></div><button class="b" onclick="clearG()">مسح</button></div>
+</section>
+
+<section class="sec" id="cert">
+<h2>🎓 شهادة الإنجاز</h2>
+<div class="card"><input id="nm" placeholder="اكتبي اسمك هنا" oninput="cup()"><button class="b" onclick="window.print()">🖨️ طباعة / حفظ PDF</button><small>اختاري «حفظ بصيغة PDF» من نافذة الطباعة.</small></div>
+<div id="cert"><div style="font-size:34px">🌙✨📚✨🌙</div><div>مدرسة عمرة بنت حزم الابتدائية</div><h3>شهادة إنجاز</h3>
+<h3 style="color:var(--pd)">«سفيرة اللغة العربية والرياضيات»</h3><p>تُمنح الطالبة</p><div id="cn">………</div>
+<p>تقديراً لمشاركتها المتميزة في اليوم العالمي للغة العربية.<br>درجتها: <b id="cs2">٠ / ١٥٠</b> · تاريخ المشاركة: <b id="cdt"></b></p>
+<div class="sg"><div>المعلمة<br><b>صالحة العماري</b></div><div>رائدة النشاط<br><b>بدرية السهلي</b></div><div>مديرة المدرسة<br><b>حياة المجنوني</b></div></div></div>
+</section>
+</main>
+<footer>🌙 مدرسة عمرة بنت حزم الابتدائية<br>المعلمة: صالحة العماري · رائدة النشاط: بدرية السهلي · مديرة المدرسة: حياة المجنوني</footer>
+<script>
+const $=s=>document.querySelector(s),AR='٠١٢٣٤٥٦٧٨٩',ar=s=>String(s).replace(/\d/g,d=>AR[d]);
+const O=['','واحد','اثنان','ثلاثة','أربعة','خمسة','ستة','سبعة','ثمانية','تسعة'],T=['عشرة','أحد عشر','اثنا عشر','ثلاثة عشر','أربعة عشر','خمسة عشر','ستة عشر','سبعة عشر','ثمانية عشر','تسعة عشر'],TT=['','','عشرون','ثلاثون','أربعون','خمسون','ستون','سبعون','ثمانون','تسعون'],H=['','مئة','مئتان','ثلاثمئة','أربعمئة','خمسمئة','ستمئة','سبعمئة','ثمانمئة','تسعمئة'];
+function words(n){const p=[],th=n/1000|0,h=n%1000/100|0,r=n%100;
+if(th)p.push(th==1?'ألف':th==2?'ألفان':O[th]+' آلاف');if(h)p.push(H[h]);
+if(r){if(r<10)p.push(O[r]);else if(r<20)p.push(T[r-10]);else{const o=r%10;p.push((o?O[o]+' و':'')+TT[r/10|0])}}
+return p.join(' و')}
+const norm=s=>s.replace(/[\u064B-\u0652ـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/مائ/g,'مئ').replace(/\s+/g,'');
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),shuf=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const Q=(t,o,a,e)=>({t,o,a,e});
+function party(){for(let i=0;i<26;i++){const s=document.createElement('span');s.className='cf';s.textContent=['⭐','🎉','✨','🌙','🎊'][i%5];s.style.left=rnd(0,95)+'%';s.style.animationDelay=Math.random()*.6+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3200)}}
+/* التنقل والتقدم */
+const secs=[['home','🏠 الرئيسية'],['num','🔢 الأرقام'],['geo','📐 هندسة الحروف'],['prob','📖 المسائل'],['quiz','🏆 التحدي'],['cre','🎨 المبدعات'],['cert','🎓 الشهادة']];
+$('#nav').innerHTML=secs.map(s=>`<button data-s="${s[0]}" onclick="go('${s[0]}')">${s[1]}</button>`).join('');
+function go(id){document.querySelectorAll('.sec').forEach(e=>e.classList.toggle('on',e.id==id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s==id));scrollTo(0,0);if(id=='cert')cup()}
+const done={};function mark(k){done[k]=1;const p=Math.round(Object.keys(done).length/6*100);$('#pb').style.width=p+'%';$('#pt').textContent='إنجازك: '+ar(p)+'٪'+(p==100?' 🏅 اذهبي إلى الشهادة!':'');if(p==100)party()}
+/* محرك الأسئلة */
+function ask(el,q,cb){let d=0;el.innerHTML=`<div>${ar(q.t)}</div><div class="opts">${q.o.map(o=>`<button>${ar(o)}</button>`).join('')}</div><div class="fb"></div>`;
+const bs=[...el.querySelectorAll('.opts button')],fb=el.querySelector('.fb');
+const fin=i=>{if(d)return;d=1;bs.forEach(b=>b.disabled=1);bs[q.a].classList.add('good');const ok=i==q.a;if(!ok&&i>=0)bs[i].classList.add('bad');
+fb.innerHTML=ok?'🎉 أحسنتِ! '+ar(q.e):(i<0?'⏰ انتهى الوقت! ':'💡 لا بأس، حاولي مجدداً! ')+'الإجابة الصحيحة: '+ar(q.o[q.a])+' — '+ar(q.e);if(ok)party();cb&&cb(ok)};
+bs.forEach((b,i)=>b.onclick=()=>fin(i));return()=>fin(-1)}
+function series(el,qs,fn){let i=0,s=0;(function show(){const h=document.createElement('div');el.innerHTML=`<small>سؤال ${ar(i+1)} من ${ar(qs.length)}</small>`;el.appendChild(h);
+ask(h,qs[i],ok=>{if(ok)s++;const b=document.createElement('button');b.className='b';b.textContent=i+1<qs.length?'التالي ◀':'إنهاء ✔';
+b.onclick=()=>{i++;if(i<qs.length)show();else{el.innerHTML=`<div class="fb">🌟 أنهيتِ التمرين: ${ar(s)} من ${ar(qs.length)}</div>`;fn&&fn(s)}};h.appendChild(b)})})()}
+/* الأرقام */
+function newNum(){const n=rnd(1000,9999);$('#ns').textContent=ar(n);$('#nw').textContent=words(n)}newNum();
+$('#ni').oninput=e=>{const n=+e.target.value;$('#no').textContent=n>=1&&n<=9999?'🗣️ '+words(n):''};
+let nc=0;const place=['الآحاد','العشرات','المئات','الآلاف'];
+function drill(){const h=$('#dr');let q;
+if(Math.random()<.5){const dg=shuf([1,2,3,4,5,6,7,8,9]).slice(0,4),n=+dg.join(''),pos=rnd(0,3),d=dg[3-pos],v=d*10**pos,vs=shuf([1,10,100,1000].map(k=>d*k));
+q=Q(`في العدد ${n}: ما القيمة المنزلية للرقم ${d}؟`,vs.map(String),vs.indexOf(v),`الرقم ${d} في منزلة ${place[pos]} فقيمته ${v}.`)}
+else{const n=rnd(100,9999),vs=shuf([n,n+10,n-10,n+100].filter(x=>x>0)),ix=vs.indexOf(n);q=Q(`ما العدد الذي يُكتب: «${words(n)}»؟`,vs.map(String),ix,`${words(n)} = ${n}.`)}
+ask(h,q,ok=>{if(ok&&++nc>=3)mark('n')})}drill();
+let wn=2456;const wsh=n=>{const a=[n/1000|0,n%1000/100|0,n%100].map((x,i)=>x*[1000,100,1][i]).filter(Boolean);return a.map(x=>words(x)+' ('+ar(x)+')').join(' + ')};
+function newW(){wn=rnd(1000,9999);$('#wg').textContent=ar(wn);$('#wi').value='';$('#wf').textContent=''}
+function chkW(){const v=$('#wi').value;if(!v.trim())return;const ok=norm(v)==norm(words(wn));
+$('#wf').innerHTML=ok?`🎉 ممتاز! كتبتِ العدد صحيحاً.<br>التفسير: ${wsh(wn)}`:`💡 كادت! الصواب: <b>${words(wn)}</b><br>التفسير: ${wsh(wn)}`;if(ok){party();mark('w')}}
+/* الهندسة */
+const nm={t:'المثلثات',s:'المربعات',r:'المستطيلات'};let tg,fd,tot,lock;
+function round(){const ty=['t','s','r'],c=[];for(let i=0;i<12;i++)c.push(ty[rnd(0,2)]);tg=ty[rnd(0,2)];if(c.filter(x=>x==tg).length<2)c[0]=c[1]=tg;
+tot=c.filter(x=>x==tg).length;fd=0;const cl=['#1b8f94','#e3a72f','#e58aa3','#0f6468'];
+$('#gs').innerHTML=c.map((t,i)=>{const f=cl[rnd(0,3)],s=t=='t'?`<polygon points="50,15 15,85 85,85" fill="${f}"/>`:t=='s'?`<rect x="22" y="22" width="56" height="56" fill="${f}"/>`:`<rect x="10" y="30" width="80" height="40" fill="${f}"/>`;
+return `<g class="sh" data-t="${t}" transform="translate(${i%4*100},${(i/4|0)*100})"><rect width="100" height="100" rx="12" fill="#fffaf0" stroke="#e3a72f" stroke-dasharray="4"/>${s}</g>`}).join('');
+$('#gt').textContent='انقري على جميع '+nm[tg]+' في الزخرفة!';$('#gf').textContent='';
+document.querySelectorAll('.sh').forEach(g=>g.onclick=()=>{if(g.classList.contains('f'))return;
+if(g.dataset.t==tg){g.classList.add('f');fd++;$('#gf').textContent='✔ وجدتِ '+ar(fd)+' من '+ar(tot);if(fd==tot){party();$('#gf').textContent='🎉 رائع! وجدتِ كل '+nm[tg]+'!';mark('g')}}
+else $('#gf').textContent='💡 هذا ليس من '+nm[tg]+'، تأملي عدد الأضلاع وطولها.'})}round();
+series($('#sy'),[Q('كم محور تناظر للمستطيل (غير المربع)؟',['1','2','4','0'],1,'للمستطيل محوران: أفقي ورأسي.'),
+Q('أي شكل له محور تناظر واحد فقط؟',['المربع','المستطيل','المثلث متساوي الساقين','الدائرة'],2,'المثلث متساوي الساقين يُطوى من منتصف القاعدة فقط.'),
+Q('أكملي النمط: ◆ ▲ ◆ ▲ ◆ ؟',['◆','▲','●','■'],1,'النمط يتكرر: معين ثم مثلث.'),
+Q('كم محور تناظر للمثلث متساوي الأضلاع؟',['1','2','3','6'],2,'له ثلاثة محاور، من كل رأس إلى منتصف الضلع المقابل.')]);
+/* المسائل */
+series($('#pq'),[Q('في مكتبة المدرسة ٤٥٦ كتاباً عربياً و٢٨٩ كتاباً إنجليزياً. كم كتاباً في المكتبة؟',['735','745','755','645'],1,'٤٥٦ + ٢٨٩ = ٧٤٥.'),
+Q('كتبت سارة كلمة «الرياضيات» ٦ مرات. كم حرفاً كتبت؟ (عدد حروفها ٩)',['45','54','63','48'],1,'٩ × ٦ = ٥٤.'),
+Q('حروف اللغة العربية ٢٨ حرفاً. حفظت نورة ١٢ حرفاً. كم حرفاً بقي؟',['14','16','18','15'],1,'٢٨ − ١٢ = ١٦.'),
+Q('في المكتبة ٥ رفوف، في كل رف ٢٤ كتاباً. استُعير منها ٢٠ كتاباً. كم كتاباً بقي؟',['100','110','120','90'],0,'٥ × ٢٤ = ١٢٠، ثم ١٢٠ − ٢٠ = ١٠٠.'),
+Q('قرأت منى ربع كتاب عدد صفحاته ٨٠ صفحة. كم صفحة قرأت؟',['10','20','40','60'],1,'ربع ٨٠ = ٨٠ ÷ ٤ = ٢٠.')],()=>mark('p'));
+/* التحدي */
+const QZ=[['القيمة المنزلية للرقم 5 في العدد 3582 هي:',['5','50','500','5000'],2,'الرقم ٥ في منزلة المئات.'],
+['اكتبي 703 بالحروف:',['سبعمئة وثلاثة','سبعمئة وثلاثون','سبعون وثلاثة','سبعمئة وثلاثمئة'],0,'٧٠٣ = سبعمئة وثلاثة.'],
+['245 + 130 = ؟',['365','375','385','475'],1,'٢٤٥ + ١٣٠ = ٣٧٥.'],['9 × 6 = ؟',['45','54','56','63'],1,'٩ × ٦ = ٥٤.'],
+['أكبر عدد فيما يلي:',['4087','4780','4078','4708'],1,'٤٧٨٠ فيه أكبر رقم في المئات.'],
+['نصف العدد 18 هو:',['6','8','9','12'],2,'١٨ ÷ ٢ = ٩.'],['3/4 + 1/4 = ؟',['4/8','1','3/16','2/4'],1,'الأرباع تكتمل: ٤/٤ = ١.'],
+['في مكتبة 8 رفوف، في كل رف 125 كتاباً. العدد الكلي:',['800','900','1000','1025'],2,'٨ × ١٢٥ = ١٠٠٠.'],
+['كتبت علا كلمة «مدرسة» ٣ مرات (٥ حروف). كم حرفاً؟',['10','15','18','20'],1,'٥ × ٣ = ١٥.'],['1000 − 358 = ؟',['642','652','742','648'],0,'١٠٠٠ − ٣٥٨ = ٦٤٢.'],
+['أكملي النمط: 3، 6، 12، 24، ؟',['36','48','30','27'],1,'كل عدد يساوي ضعف السابق.'],
+['محيط مستطيل طوله 9 سم وعرضه 4 سم:',['13','26','36','18'],1,'(٩ + ٤) × ٢ = ٢٦ سم.'],
+['مساحة مربع طول ضلعه 7 سم:',['28','14','49','42'],2,'٧ × ٧ = ٤٩ سم².'],['عدد محاور تناظر المربع:',['1','2','4','8'],2,'محوران قطريان ومحوران يمر كل منهما بمنتصفي ضلعين.'],
+['اشترت 3 كتب سعر الكتاب 24 ريالاً ودفعت 100. الباقي:',['28','38','18','72'],0,'٣ × ٢٤ = ٧٢، و١٠٠ − ٧٢ = ٢٨.']].map(x=>Q(...x));
+let qi,qp,qc,tm,tl;
+function qBegin(){qi=0;qp=0;qc=0;$('#qs').style.display='none';qNext()}
+function qNext(){if(qi>=15)return qEnd();const pt=[5,10,15][qi/5|0];$('#qi').textContent=`السؤال ${ar(qi+1)} من ١٥ · المستوى: ${['سهل','متوسط','صعب'][qi/5|0]} · النقاط: ${ar(qp)}`;tl=30;$('#qt').textContent='⏱ '+ar(tl);clearInterval(tm);
+const r=ask($('#qh'),QZ[qi],ok=>{clearInterval(tm);if(ok){qp+=pt;qc++}$('#qi').textContent=`النقاط: ${ar(qp)}`;const b=document.createElement('button');b.className='b';b.textContent=qi<14?'التالي ◀':'عرض النتيجة 🏁';b.onclick=()=>{qi++;qNext()};$('#qh').appendChild(b)});
+tm=setInterval(()=>{tl--;$('#qt').textContent='⏱ '+ar(tl);if(tl<=0){clearInterval(tm);r()}},1000)}
+function qEnd(){$('#qt').textContent='';$('#qi').textContent='';const st=qp>=120?'🌟🌟🌟':qp>=70?'🌟🌟':'🌟';
+$('#qh').innerHTML=`<div class="big">${st}<br>${ar(qp)} / ١٥٠</div><p style="text-align:center">أجبتِ صحيحاً عن ${ar(qc)} من ١٥ سؤالاً. ${qp>=120?'عبقرية حقاً!':qp>=70?'أداء جميل، واصلي!':'بداية طيبة، جرّبي مرة أخرى!'}</p><div style="text-align:center"><button class="b" onclick="qBegin()">🔁 إعادة</button><button class="b" onclick="go('cert')">🎓 شهادتي</button></div>`;
+window.fs=qp;party();mark('q')}
+/* المبدعات */
+function card(){const s=$('#cs').value.trim(),n=+$('#cnum').value;if(!s||n<1||n>9999){$('#cd').style.display='block';$('#cd').textContent='اكتبي جملة وعدداً بين ١ و٩٩٩٩ 🌸';return}
+const d=$('#cd');d.style.display='block';d.innerHTML=`<div style="font-size:22px">📝 ${s.replace(/</g,'&lt;')}</div><div class="big">${ar(n)}</div><div style="font-size:22px;color:var(--td);font-weight:700">${words(n)}</div>`;party();mark('c')}
+const SH=['','◆','▲','■','●','★'],CL=['','#1b8f94','#e3a72f','#d9728f','#0f6468','#e3a72f'],gr=[];
+for(let i=0;i<36;i++){const b=document.createElement('button');b.dataset.v=0;b.onclick=()=>{const v=(+b.dataset.v+1)%6;set(i,v);if($('#mr').checked)set(i-i%6+5-i%6,v)};$('#grid').appendChild(b);gr.push(b)}
+function set(i,v){gr[i].dataset.v=v;gr[i].textContent=SH[v];gr[i].style.color=CL[v]}
+function clearG(){gr.forEach((_,i)=>set(i,0))}
+/* الشهادة */
+function cup(){$('#cn').textContent=$('#nm').value.trim()||'………';$('#cs2').textContent=ar(window.fs||0)+' / ١٥٠';$('#cdt').textContent=new Date().toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'})}
+go('home');
+</script>
+</body>
+</html>
